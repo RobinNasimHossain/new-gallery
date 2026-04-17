@@ -1,0 +1,9 @@
+// -----------------------------------------------------------------------------
+// Main entry
+// Imports every partial in dependency order. Compile with `npm run build:css`
+// (or `npm run watch:css` while developing) to regenerate `style.css`.
+// -----------------------------------------------------------------------------
+
+@use 'base';
+@use 'gallery';
+@use 'responsive';
