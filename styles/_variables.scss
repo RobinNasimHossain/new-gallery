@@ -1,0 +1,24 @@
+// -----------------------------------------------------------------------------
+// Variables
+// Centralised design tokens for the gallery layout. Tweak values here and every
+// partial that consumes them will stay in sync.
+// -----------------------------------------------------------------------------
+
+// Grid
+$grid-gap: 3px;
+$grid-columns: 6;
+$grid-columns-mobile: 2;
+$grid-row-height: 150px;
+
+// Breakpoints
+$breakpoint-sm: 576px;
+
+// Spans
+$span-big-col: 6;
+$span-big-row: 2;
+$span-normal-col: 2;
+$span-normal-row: 2;
+$span-wide-col: 2;
+$span-wide-row: 1;
+$span-small-col: 1;
+$span-small-row: 1;

@@ -1,0 +1,21 @@
+// -----------------------------------------------------------------------------
+// Responsive
+// Media-query overrides. Collapses every tile onto a single-column-per-span
+// layout on small screens.
+// -----------------------------------------------------------------------------
+
+@use 'variables' as *;
+
+@media screen and (max-width: $breakpoint-sm) {
+  .container {
+    grid-template-columns: repeat($grid-columns-mobile, 1fr);
+
+    .big-layout,
+    .normal-layout,
+    .small-layout,
+    .thred-img {
+      grid-column: span 1;
+      grid-row: span 1;
+    }
+  }
+}

@@ -1,0 +1,41 @@
+// -----------------------------------------------------------------------------
+// Gallery
+// Grid container and layout modifiers that describe how each tile spans the
+// underlying CSS Grid.
+// -----------------------------------------------------------------------------
+
+@use 'variables' as *;
+
+.container {
+  display: grid;
+  gap: $grid-gap;
+  grid-template-columns: repeat($grid-columns, 1fr);
+  grid-template-rows: repeat($grid-columns, $grid-row-height);
+
+  img {
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.big-layout {
+  grid-column: span $span-big-col;
+  grid-row: span $span-big-row;
+}
+
+.normal-layout {
+  grid-column: span $span-normal-col;
+  grid-row: span $span-normal-row;
+}
+
+// `thred-img` is kept for backwards compatibility with the existing markup; it
+// represents a wide tile that only spans a single row.
+.thred-img {
+  grid-column: span $span-wide-col;
+  grid-row: span $span-wide-row;
+}
+
+.small-layout {
+  grid-column: span $span-small-col;
+  grid-row: span $span-small-row;
+}
